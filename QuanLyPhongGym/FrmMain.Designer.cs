@@ -132,6 +132,10 @@ namespace QuanLyPhongGym
             btnDiemDanh.TabIndex = 8;
             btnDiemDanh.Text = "Điểm danh";
             btnDiemDanh.UseVisualStyleBackColor = true;
+
+
+            btnDiemDanh.Click += btnDiemDanh_Click;
+
             // 
             // btnThongKe
             // 

@@ -6,7 +6,11 @@
         {
             InitializeComponent();
 
+
             lblNguoiDung.Text = "XIN CHÀO " ;
+
+            lblNguoiDung.Text = "XIN CHÀO ";
+
 
             // ===== Phần của Phong =====
             btnHoiVien.Click += (s, e) =>
@@ -34,9 +38,24 @@
             // ===== Phần của Khôi =====
             // Khi làm xong form, thay dòng ChuaCo(...) bằng đoạn mở form thật, ví dụ:
             //   btnDiemDanh.Click += (s, e) => { using (var f = new FrmDiemDanh()) f.ShowDialog(); };
+
             btnDiemDanh.Click += (s, e) => ChuaCo("Điểm danh");
             btnThongKe.Click += (s, e) => ChuaCo("Thống kê doanh thu");
             btnHuanLuyenVien.Click += (s, e) => ChuaCo("Quản lý huấn luyện viên");
+
+            btnDiemDanh.Click += (s, e) => 
+            { 
+                using (var f = new FrmDiemDanh()) f.ShowDialog(); 
+            };
+            btnThongKe.Click += (s, e) => 
+            { 
+                using (var f = new FrmThongKe()) f.ShowDialog(); 
+            };
+            btnHuanLuyenVien.Click += (s, e) => 
+            { 
+                using (var f = new FrmHuanLuyenVien()) f.ShowDialog(); 
+            };
+
 
             btnThoat.Click += (s, e) => Close();
         }
@@ -55,5 +74,12 @@
         {
 
         }
+
+
+        private void btnDiemDanh_Click(object sender, EventArgs e)
+        {
+
+        }
+
     }
 }
